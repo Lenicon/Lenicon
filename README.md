@@ -29,9 +29,9 @@
 
 I'm an aspiring Software Developer / Programmer from the Philippines.
 
-- 🔭 I'm currently working on a series where I make [random web tools](https://trash-toolbox.web.app) and upload about it on [YouTube](https://youtube.com/@LeniconDev), [Tiktok](https://www.tiktok.com/@lenicondev100), and [Instagram](https://www.instagram.com/len.icon/).
 - 🤖 Started out making games, then making Discord bots, and now making whatever comes to mind.
-- 🏫 Still going through college; nothing much going on yet in life.
+- 🎨 Creating stuff using code is my art form. It's a hobby that I want to make my job, and I enjoy it a lot.
+- 🏫 Still going through college hoping to land a job one day as a programmer, or whatever job that makes good enough money that I can handle nowadays.
 
 
 
