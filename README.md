@@ -1,5 +1,5 @@
 <div id="header" align="center">
-<img src="https://images.weserv.nl/?url=https://avatars.githubusercontent.com/u/87086479?v=4&fit=cover&mask=circle&maxage=7d"/>
+<img src="https://images.weserv.nl/?url=https://avatars.githubusercontent.com/u/87086479?v=4&fit=cover&mask=circle&maxage=7d" width="25%"/>
 
   <div id="badges">
   <a href="https://lenicon.itch.io" target="_blank">
