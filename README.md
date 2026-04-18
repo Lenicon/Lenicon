@@ -8,8 +8,8 @@
   <a href="https://youtube.com/LeniconDev" target="_blank">
     <img src="https://img.shields.io/badge/YouTube-ff0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Youtube Badge"/>
   </a>
-  <a href="https://x.com/LeniconDev" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter/X-black?style=for-the-badge&logo=x&logoColor=white" alt="Twitter / X Badge"/>
+  <a href="https://bsky.app/profile/lenicon.bsky.social" target="_blank">
+    <img src="https://img.shields.io/badge/Bluesky-41adff?style=for-the-badge&logo=bluesky&logoColor=white" alt="Bluesky Badge"/>
   </a>
   <a href="https://www.tiktok.com/@lenicondev100" target="_blank">
     <img src="https://img.shields.io/badge/Tiktok-FF0050?style=for-the-badge&logo=tiktok&logoColor=white" alt="Tiktok Badge"/>
