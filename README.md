@@ -23,7 +23,7 @@
   
 <h2>Hi there, I'm Len! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/></h2>
 
-<p>Honestly, just check out my <a href="https://lenicondev.web.app" target="_blank">portfolio</a>, everything's there!
+<p>Honestly, just check out my <a href="https://lenicondev.web.app" target="_blank">really cool portfolio</a>, everything's there but cooler!
 
 </div>
 
