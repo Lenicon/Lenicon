@@ -23,7 +23,19 @@
   
 <h2>Hi there, I'm Len! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/></h2>
 
+<p>Honestly, just check out my <a href="https://lenicondev.web.app" target="_blank">portfolio</a>, everything's there!
+
 </div>
+
+### :file_folder: Latest Projects:
+
+I'm quite proud of what I made. I hope you'll be part of them!
+
+- <a href="https://nookbookie.web.app" target="_blank">nookbookie</a> - a whimsical library for whimsical people; it's so cute and so much more
+- <a href="https://assesser.web.app" target="_blank">Assesser</a> - anti-cheat exam creator with lots of features; used by professors from UEP.
+- <a href="https://buotany.vercel.app" target="_blank">Buotany</a> - plant disease detection; it's the simplest app I made for a project.
+
+
 
 ### :technologist: About Me:
 
@@ -37,6 +49,8 @@ I'm an aspiring Software Developer / Programmer from the Philippines.
 
 ### 🛠️ Languages and Tools:
 <div>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" title="NextJS" alt="NextJS" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" title="Supabase" alt="Supabase" width="40" height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg" title="TypeScript" alt="TypeScript" width="40" height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original-wordmark.svg" title="React" alt="React" width="40" height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/vitejs/vitejs-original.svg" title="ViteJS" alt="ViteJS" width="40" height="40"/>&nbsp;
